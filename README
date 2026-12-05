@@ -1,0 +1,21 @@
+# CS283 Final Project — AI Model-Selection Reliability
+
+## Repository files
+- `CS283_Project.ipynb` — data loading and validation, exploratory analysis, a short pilot, both experiments, and generation of tables and figures.
+- `requirements.txt` — Python dependencies for running the notebook locally.
+- `cs283_outputs/` — generated CSV summaries and PNG figures (created by running the notebook; not required to be committed).
+- `cs283_outputs.zip` — ZIP of the generated outputs (created by the notebook; downloadable in Colab).
+
+
+## Data source and usage
+The notebook downloads the publicly released [WorkBench Revisited](https://github.com/olly-styles/WorkBench) item-level results from: `https://raw.githubusercontent.com/olly-styles/WorkBench/main/data/results/item_level_results.csv.gz`
+It filters to `run_group == "revisited_2026"` and checks for one recorded outcome per model and task. This subset contains **24 models, 690 tasks, and 69 workflow templates** (10 task variations per template). 
+
+The original WorkBench GitHub repository lists an **MIT license**; consult the [upstream repository and license](https://github.com/olly-styles/WorkBench/blob/main/LICENSE) for its terms and attribution. The data is downloaded automatically; no manual dataset upload is needed.
+The analysis reuses published benchmark outcomes. It does not rerun the AI models and does not require model API keys.
+
+## How to reproduce the results
+1. Open `CS283_Project.ipynb` in Google Colab (you can download it from this repository and upload it to Colab).
+2. Select **Runtime → Run all**. The notebook downloads the data, validates it, runs the pilot and both experiments, and makes the charts and CSV summaries.
+3. Find the generated files in the Colab Files sidebar under `cs283_outputs/`. The last cell also creates and downloads `cs283_outputs.zip`.
+4. Compare the summary CSVs and charts with the paper using the mapping below.
