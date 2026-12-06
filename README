@@ -1,7 +1,7 @@
 # CS283 Final Project — AI Model-Selection Reliability
 
 ## Repository files
-- `CS283_Project.ipynb` — data loading and validation, exploratory analysis, a short pilot, both experiments, and generation of tables and figures.
+- `CS283_Project_MVucetic.ipynb` — data loading and validation, exploratory analysis, a short pilot, both experiments, and generation of tables and figures.
 - `requirements.txt` — Python dependencies for running the notebook locally.
 - `cs283_outputs/` — generated CSV summaries and PNG figures (created by running the notebook; not required to be committed).
 - `cs283_outputs.zip` — ZIP of the generated outputs (created by the notebook; downloadable in Colab).
